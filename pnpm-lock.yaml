@@ -221,8 +221,8 @@ importers:
         specifier: ^13.0.3
         version: 13.0.3
       caspian-sdk:
-        specifier: ^0.6.1
-        version: 0.6.1
+        specifier: ^0.6.4
+        version: 0.6.4
       drizzle-orm:
         specifier: ^0.45.2
         version: 0.45.2(@types/better-sqlite3@9.6.0)(@types/pg@8.20.4)(better-sqlite3@13.0.3)(pg@8.22.0)
@@ -1281,8 +1281,8 @@ packages:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
 
-  caspian-sdk@0.6.1:
-    resolution: {integrity: sha512-1IampbvMu4OprtxKdasqyHck9Dj1+p4ASqnurpCZDKoqrmG0H8e2wG/vzJ9FtskIH3ytVr+Tz9JiLJhB78/v6g==}
+  caspian-sdk@0.6.4:
+    resolution: {integrity: sha512-t8jL+ewAsHVAs5LqWCFSdXrq/1yvtf/qUDKD8/Cki+7380KvQlEx7pLI3IV8WkoKuHxMwSGNiYKiVwJjqSWuEQ==}
     engines: {node: '>=18'}
 
   chai@6.2.2:
@@ -3406,7 +3406,7 @@ snapshots:
 
   callsites@3.1.0: {}
 
-  caspian-sdk@0.6.1: {}
+  caspian-sdk@0.6.4: {}
 
   chai@6.2.2: {}
 
