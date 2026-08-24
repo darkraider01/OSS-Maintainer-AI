@@ -72,7 +72,7 @@
     "@types/node": "^26.1.2",
     "@types/pg": "^8.20.4",
     "@typescript-eslint/eslint-plugin": "^8.66.0",
-    "@typescript-eslint/parser": "^8.66.0",
+    "@typescript-eslint/parser": "^8.67.0",
     "drizzle-kit": "^0.31.10",
     "eslint": "^10.8.1",
     "globals": "^17.9.0",
